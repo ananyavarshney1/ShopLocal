@@ -1,0 +1,122 @@
+{
+  "project_info": {
+    "project_number": "865662740122",
+    "firebase_url": "https://foodorderapp-1811e-default-rtdb.firebaseio.com",
+    "project_id": "foodorderapp-1811e",
+    "storage_bucket": "foodorderapp-1811e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865662740122:android:7b12ea416b0f1c1cb4e123",
+        "android_client_info": {
+          "package_name": "com.example.adminfoodorderapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "865662740122-ejv7htsbghvt2doi5h5b6vnqajk1dnah.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.adminfoodorderapp",
+            "certificate_hash": "0b0b68bd7c69e5c7b6af283a0f743c0c148f4f96"
+          }
+        },
+        {
+          "client_id": "865662740122-u25psg0et9m90u7tum49j95ena8f06mq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0H9allNqt6PlwiPswcqSX9iDeFIVF3zQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "865662740122-u25psg0et9m90u7tum49j95ena8f06mq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865662740122:android:0075a421343f19e2b4e123",
+        "android_client_info": {
+          "package_name": "com.example.foodorderapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "865662740122-kidpn6i67dt4ha1b49vh42m41h8gsnjh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.foodorderapp",
+            "certificate_hash": "0b0b68bd7c69e5c7b6af283a0f743c0c148f4f96"
+          }
+        },
+        {
+          "client_id": "865662740122-u25psg0et9m90u7tum49j95ena8f06mq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0H9allNqt6PlwiPswcqSX9iDeFIVF3zQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "865662740122-u25psg0et9m90u7tum49j95ena8f06mq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865662740122:android:e0e0d36409bf83ccb4e123",
+        "android_client_info": {
+          "package_name": "com.example.shoplocaladmin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "865662740122-drje2d68afjbl6magvei7aci8t72g7dv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.shoplocaladmin",
+            "certificate_hash": "0b0b68bd7c69e5c7b6af283a0f743c0c148f4f96"
+          }
+        },
+        {
+          "client_id": "865662740122-u25psg0et9m90u7tum49j95ena8f06mq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0H9allNqt6PlwiPswcqSX9iDeFIVF3zQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "865662740122-u25psg0et9m90u7tum49j95ena8f06mq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
